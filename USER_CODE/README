@@ -1,0 +1,9 @@
+
+Description:
+  Wave-induced stress parameterization module. This version seems to work fine on Betzy but has problems when running locally. The v_stoke_zu(k=36) is increasing for unknown reason when 1 or 2 cores are used and the simulation immediately crash when 4 cores are used. The problem may relate to the SUBROUTINE calc_mfl_wave.
+
+Time of creation:
+  09.11.2023
+
+PALM version: 21.10
+  
